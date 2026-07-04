@@ -5,7 +5,7 @@ idf_component_register(SRCS "main.c"
                              "mjpeg_server.c"
                              "yolo_task.cpp"
                        INCLUDE_DIRS "."
-                       REQUIRES esp_mm esp_driver_isp esp_driver_cam esp_driver_i2c sensor_init esp_h264 esp_wifi nvs_flash esp_http_server esp_driver_ppa esp_timer esp_new_jpeg esp-dl
+                       REQUIRES esp_mm esp_driver_isp esp_driver_cam esp_driver_i2c sensor_init esp_h264 esp_wifi nvs_flash esp_http_server esp_driver_ppa esp_timer esp_new_jpeg esp-dl esp_ringbuf
                        )
 
 # Get the esp-dl directory to include utilities.cmake
